@@ -1,0 +1,12 @@
+{
+    "credentials":{
+    "username":"tomsmith",
+    "password":"SuperSecretPassword!",
+    "invalidUsername":"invalid",
+    "invalidPassword":"SuperSecretPassword"
+    },
+    "loginPage":{
+        "errorMessage":"username is invalid",
+        "expectedUrl":"login"
+    }
+}

@@ -1,0 +1,31 @@
+{
+  "name": "playwrighpracticefw",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "lint": "eslint .",
+    "lint:fix": "eslint . --fix",
+    "typecheck": "tsc --noEmit",
+    "bddgen": "bddgen",
+    "test:bdd": "npm run bddgen && npx playwright test -- config=playwright.config.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@eslint/js": "^9.25.1",
+    "@playwright/test": "^1.59.1",
+    "@types/node": "^25.6.0",
+    "eslint": "^9.25.1",
+    "globals": "^17.5.0",
+    "typescript": "^6.0.3",
+    "typescript-eslint": "^8.58.2"
+  },
+  "dependencies": {
+    "@cucumber/cucumber": "^12.8.2",
+    "allure-playwright": "^3.7.1",
+    "playwright": "^1.59.1",
+    "playwright-bdd": "^8.5.0"
+  }
+}
